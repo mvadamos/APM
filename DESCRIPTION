@@ -10,7 +10,7 @@ Description: The APM package imports mass spectrometry imaging data in the '.txt
             enrichment of each cluster/particle is calculated. The precision is provided with each caclulated 
             enrichment value with uncertainty for each measurement determined via counting statistics and error 
             propagated using partial derivatives. 
-License: MIT + file LICENSE
+License: GPL (>= 2)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports:
@@ -20,4 +20,4 @@ Imports:
   ggplot2,
   magick, 
   readxl
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
