@@ -18,7 +18,7 @@ Currently with this package, you can:
 
 Here is the easiest way to install the APM package:
 
-1. Install the 'devtools'pak' package - `install.packages('pak')`
+1. Install the 'pak' package - `install.packages('pak')`
 2. Install APM package using pak package - `pak::pak('mvadamos/APM')`
 
 ## Known Issues (Work in Progress)
