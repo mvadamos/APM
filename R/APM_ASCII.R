@@ -28,6 +28,9 @@
 #' @export
 
 APM_ASCII <- function(inpath, tol, max_clust, cm, dim = 1, t_area = FALSE){
+  # Loading packages
+  library(mclust)
+
   # Start a timer to see how long the function takes
   start_time <- Sys.time()
 
