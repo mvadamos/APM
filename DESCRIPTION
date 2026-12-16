@@ -1,0 +1,23 @@
+Package: APM
+Title: Perform Automated Particle Measurement for Uranium-Bearing Particles from ToF-SIMS Imaging Data
+Version: 1.0
+Authors@R: 
+    person("Michael Vic", "Adamos", , "michael.adamos@postgrad.curtin.edu.au", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0009-5336-571X"))
+Description: The APM package imports mass spectrometry imaging data in the '.txt' format with the number of counts 
+            of 235U+, U+, 235UO+, UO+, 235UO2+ and UO2+ ions for each pixel provided. Cluster analysis is performed 
+            using Gaussian Mixture Models to determine the location of uranium-bearing particles, then the 235U 
+            enrichment of each cluster/particle is calculated. The precision is provided with each caclulated 
+            enrichment value with uncertainty for each measurement determined via counting statistics and error 
+            propagated using partial derivatives. 
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+  mclust,
+  dplyr,
+  writexl,
+  ggplot2,
+  magick, 
+  readxl
+Config/roxygen2/version: 8.0.0
